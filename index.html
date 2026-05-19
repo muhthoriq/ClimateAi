@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Climate Monitoring</title>
+
+    <!-- FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- CHART -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- PARTICLES -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+</head>
+
+<body>
+
+    <!-- PARTICLE -->
+    <div id="tsparticles"></div>
+
+    <!-- NAVBAR -->
+    <nav>
+
+        <div class="logo">
+            AI CLIMATE
+            <span>MONITORING</span>
+        </div>
+
+        <ul>
+
+            <li><a href="#dashboard">Dashboard</a></li>
+
+            <li><a href="#prediction">Prediction</a></li>
+
+            <li><a href="#map">Map</a></li>
+
+            <li><a href="#news">News</a></li>
+
+            <li><a href="#about">About</a></li>
+            
+        </ul>
+
+        <button class="login-btn">
+            Login
+        </button>
+
+    </nav>
+
+<section class="sdgs-section" id="about">
+
+    <div class="sdgs-left">
+
+        <h2>
+            What is SDGs?
+        </h2>
+
+        <p>
+            Sustainable Development Goals (SDGs) adalah tujuan pembangunan berkelanjutan yang ditetapkan oleh Perserikatan Bangsa-Bangsa (PBB) untuk menciptakan masa depan yang lebih baik dan berkelanjutan bagi seluruh dunia.
+        </p>
+
+        <p>
+            SDGs terdiri dari 17 tujuan global yang mencakup isu lingkungan, ekonomi, pendidikan, kesehatan, dan perubahan iklim.
+        </p>
+
+        <p>
+            Website ini mendukung SDGs terutama pada poin:
+        </p>
+
+        <ul>
+            <li>🌍 Climate Action</li>
+            <li>🏙 Sustainable Cities</li>
+            <li>💧 Clean Water</li>
+            <li>⚡ Affordable and Clean Energy</li>
+        </ul>
+
+    </div>
+
+    <div class="sdgs-right">
+
+        <div class="sdgs-card">
+
+            <h3>13</h3>
+
+            <p>
+                Climate Action
+            </p>
+
+        </div>
+
+        <div class="sdgs-card">
+
+            <h3>11</h3>
+
+            <p>
+                Sustainable Cities
+            </p>
+
+        </div>
+
+        <div class="sdgs-card">
+
+            <h3>6</h3>
+
+            <p>
+                Clean Water
+            </p>
+
+        </div>
+
+        <div class="sdgs-card">
+
+            <h3>7</h3>
+
+            <p>
+                Clean Energy
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <h1>
+                Real-Time Climate
+                Monitoring with AI
+            </h1>
+
+            <p>
+                Monitoring kondisi lingkungan secara real-time menggunakan teknologi kecerdasan buatan untuk masa depan Indonesia yang lebih baik.
+            </p>
+
+            <button>
+                View Prediction
+            </button>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="card">
+                <h3>🌫 Air Quality</h3>
+                <h2>75 AQI</h2>
+                <p>Moderate</p>
+            </div>
+
+            <div class="card">
+                <h3>🌡 Temperature</h3>
+                <h2>32°C</h2>
+                <p>+2.3°C today</p>
+            </div>
+
+            <div class="card">
+                <h3>🌧 Rainfall</h3>
+                <h2>120 mm</h2>
+                <p>15% this week</p>
+            </div>
+
+            <div class="card">
+                <h3>💧 Humidity</h3>
+                <h2>65%</h2>
+                <p>Comfortable</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MAIN DASHBOARD -->
+
+    <section class="dashboard" id="dashboard">
+
+        <!-- CHART -->
+
+        <div class="chart-box">
+
+            <div class="title-row">
+
+                <h2>Air Quality Index Trend</h2>
+
+                <button>
+                    Last 7 Days
+                </button>
+
+            </div>
+
+            <canvas id="myChart"></canvas>
+
+        </div>
+
+        <!-- AI BOX -->
+
+        <div class="ai-box">
+
+            <h2>AI Climate Insight</h2>
+
+            <p>
+                Kualitas udara di Jakarta diprediksi memburuk dalam 3 hari ke depan akibat peningkatan polusi kendaraan dan kondisi cuaca yang stabil.
+            </p>
+
+            <button>
+                View Details
+            </button>
+
+        </div>
+
+    </section>
+    
+    <section class="map-section" id="map">
+
+    <h2>Indonesia Climate Map</h2>
+
+    <iframe
+        src="https://www.google.com/maps/embed?...">
+    </iframe>
+
+    </section>
+
+
+    <!-- NEWS -->
+
+    <section class="news-section" id="news">
+
+        <div class="news-title">
+
+            <h2>Indonesia Climate News</h2>
+
+            <p>View All News →</p>
+
+        </div>
+
+        <div class="news-container">
+    <a href="https://m.beritajakarta.id/read/152724/Waspada%20Potensi%20Banjir%20Rob%20Pesisir%20Jakarta%20hingga%2021%20Mei" target="_blank">
+
+            <div class="news-card">
+
+                <img src="Gambar/996b58795a7ab9af4fde36d0aa298a7f.jpg">
+
+                <div class="news-content">
+
+                    <span>Cuaca Ekstrim</span>
+
+                    <h3>
+                        Hujan Lebat Jakarta
+                    </h3>
+
+                    <p>
+                       BPBD: Waspada Potensi Banjir Rob Pesisir Jakarta hingga 21 Mei.
+                    </p>
+
+                </div>
+
+            </div>
+    </a>
+    <a href="https://www.kompas.com/global/read/2026/05/19/191100370/pbb-sebut-krisis-iklim-bergerak-cepat-tapi-penanganannya-lambat" target="_blank">
+            <div class="news-card">
+
+                <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=1200">
+
+                <div class="news-content">
+
+                    <span>Perubahan Iklim</span>
+
+                    <h3>
+                        Krisis iklim global
+                    </h3>
+
+                    <p>
+                        PBB: Krisis Iklim Bergerak Cepat, tapi Penanganannya Lambat.
+                    </p>
+
+                </div>
+
+            </div>
+    </a>
+
+    <a href="https://lestari.kompas.com/read/2026/01/28/164331286/kebakaran-di-kalimantan-barat-783-hektar-area-hutan-hangus?page=all" target="_blank">
+
+            <div class="news-card">
+
+                <img src="Gambar\Gambar kebakaran hutan kalimantan.png">
+
+                <div class="news-content">
+
+                    <span>Lingkungan</span>
+
+                    <h3>
+                        Kebakaran Hutan Kalimantan
+                    </h3>
+
+                    <p>
+                        Api menghanguskan 78,3 hektar (ha) area hutan.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </a>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
